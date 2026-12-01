@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  color: #333333;
+  background-color: #f7f4ea;
+}
+
+/* ********************* HEADER ***************** */
+.header-content {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: black;
+}
+
+.header-title {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-items {
+  display: flex;
+  gap: 30px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.nav-items a {
+  color: white;
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+
+.nav-items a:hover {
+  background-color: #3a3a3a;
+}
+
+.nav-items a.active {
+  color: #1e302c;
+  background-color: #8ccfc0;
+}
+
+/* ********************* HERO ***************** */
+.hero-container {
+  display: block;
+  gap: 20px;
+  text-align: center;
+  background: radial-gradient(
+    ellipse at center,
+    #effbf6 0%,
+    #ceeae2 32%,
+    #9bd3c8 68%,
+    #70b8aa 100%
+  );
+  padding: 80px 20px;
+}
+
+.hero-container p {
+  padding-bottom: 30px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  padding-bottom: 25px;
+}
+
+h2,
+h3 {
+  padding-bottom: 20px;
+}
+
+p {
+  font-size: 1.2rem;
+}
+
+.hero-btns {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 4px;
+  border: 2px solid black;
+  color: #333333;
+}
+
+.btn-iscriviti {
+  color: white;
+  background-color: #1e302c;
+}
+
+/* ********************* MAIN ***************** */
+.main-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 30px;
+  margin: 30px auto;
+  padding: 0 200px;
+}
+
+.main-title {
+  padding-bottom: 30px;
+}
+
+.cards-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-bottom: 30px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid gainsboro;
+  border-radius: 4px;
+  align-items: center;
+  padding: 25px;
+}
+
+.main-list {
+  padding-bottom: 30px;
+}
+
+.main-list li {
+  margin-left: 25px;
+  font-size: 1.1rem;
+}
+
+blockquote {
+  border-left: 4px solid #79bfb0;
+  padding-left: 16px;
+  font-style: italic;
+}
+
+/* ********************* ASIDE ***************** */
+.aside {
+  background-color: white;
+  border: 1px solid gainsboro;
+  border-radius: 4px;
+  padding: 30px;
+}
+
+.aside-list {
+  padding-bottom: 20px;
+}
+
+.aside-list li {
+  list-style: none;
+  padding: 10px 0;
+  border-bottom: 1px solid gainsboro;
+  font-size: 1.1rem;
+}
+
+.aside-list a {
+  color: #396158;
+}
+
+.aside-list a:hover {
+  text-decoration: underline;
+}
+
+.aside p {
+  margin-left: 15px;
+  padding-bottom: 25px;
+}
+
+.aside h3 {
+  padding: 0;
+}
+
+/* ********************* FOOTER ***************** */
+.footer {
+  background-color: #262626;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 30px;
+}
+
+.footer a {
+  color: white;
+}
