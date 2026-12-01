@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iscrizione | Web Training</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header-content">
+      <section>
+        <a href="/index.html" class="header-title">Web Training</a>
+      </section>
+      <nav class="nav-items">
+        <a href="/index.html">Home</a>
+        <a href="/corsi.html">Corsi</a>
+        <a href="/iscrizione.html" class="active">Iscrizione</a>
+      </nav>
+    </header>
+    <!-- HERO SECTION -->
+    <section class="hero-container">
+      <h1>Iscriviti a un corso</h1>
+      <p>Compila il modulo: ti ricontatteremo entro due giorni lavorativi.</p>
+    </section>
+    <!-- CONTENT SECTION -->
+    <section class="main-container">
+      <h2>Modulo di iscrizione</h2>
+      <section class="main-content">
+        <form class="form">
+          <fieldset>
+            <legend>Dati personali</legend>
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Scrivi tuo nome" />
+            <label for="cognome">Cognome</label>
+            <input type="text" id="cognome" placeholder="Scrivi tuo cognome" />
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Scrivi tuo Email" />
+            <label for="telefono">Telefono</label>
+            <input
+              type="tel"
+              id="tel"
+              placeholder="Scrivi tuo numero de telefono"
+            />
+            <label for="nascita">Data di nascita</label>
+            <input
+              type="date"
+              id="nascita"
+              placeholder="Scrivi la tua data di nascita"
+            />
+          </fieldset>
+          <fieldset>
+            <legend>Dettagli del corso</legend>
+            <div class="select">
+              <label for="corso">Corso scelto</label>
+              <select name="corso" id="corso">
+                <option value="">Scegli un corso</option>
+                <option value="python">Python</option>
+                <option value="flask">Flask</option>
+                <option value="django">Django</option>
+                <option value="css">CSS</option>
+                <option value="html">HTML</option>
+                <option value="react">React</option>
+                <option value="javascript">JavaScript</option>
+              </select>
+            </div>
+            <div class="modalita">
+              <p>Modalità</p>
+              <input
+                type="radio"
+                name="modalita"
+                id="online"
+                value="Online"
+                checked
+              />
+              <label for="online">Online</label>
+              <input
+                type="radio"
+                name="modalita"
+                id="in-presenza"
+                value="In presenza"
+              />
+              <label for="in-presenza">In presenza</label>
+            </div>
+            <div class="textarea">
+              <textarea
+                name="note"
+                id="note"
+                rows="4"
+                placeholder="Scrivi qui eventuali richieste..."
+              ></textarea>
+              <input type="checkbox" name="trattamento" id="trattamento" />
+              <label for="trattamento"
+                >Accetto il trattamento dei dati personali.</label
+              >
+            </div>
+          </fieldset>
+          <div>
+            <button type="submit" class="invia">Invi iscrizione</button>
+            <button type="reset" class="anulla">Anulla</button>
+          </div>
+        </form>
+      </section>
+      <!-- ASIDE -->
+      <aside class="aside">
+        <h2>Come funziona</h2>
+        <ol class="aside-list">
+          <li>Compili il modulo</li>
+          <li>Riceviamo la richiesta</li>
+          <li>Ti contattiamo per confermare</li>
+        </ol>
+        <h2>Orari</h2>
+        <p>Lun - Ven: 9:00 - 18:00</p>
+        <p>Sabato: 9:00 - 13:00</p>
+      </aside>
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div>
+        <h2>Contatti</h2>
+        Via Esempio 1, 00100 Roma
+        <br />
+        <a href="">info@example.com</a>
+        <br />
+        <a href="">06 1234 5678</a>
+      </div>
+      <p>© 2026 Web Training. Tutti i diritti riservati.</p>
+    </footer>
+  </body>
+</html>
