@@ -24,10 +24,10 @@
       <p>Compila il modulo: ti ricontatteremo entro due giorni lavorativi.</p>
     </section>
     <!-- CONTENT SECTION -->
-    <section class="main-container">
-      <h2>Modulo di iscrizione</h2>
-      <section class="main-content">
-        <form class="form">
+    <section class="main-container-2">
+      <section class="main-content-2">
+        <h2>Modulo di iscrizione</h2>
+        <form>
           <fieldset>
             <legend>Dati personali</legend>
             <label for="nome">Nome</label>
@@ -64,38 +64,24 @@
                 <option value="javascript">JavaScript</option>
               </select>
             </div>
-            <div class="modalita">
-              <p>Modalità</p>
-              <input
-                type="radio"
-                name="modalita"
-                id="online"
-                value="Online"
-                checked
-              />
-              <label for="online">Online</label>
-              <input
-                type="radio"
-                name="modalita"
-                id="in-presenza"
-                value="In presenza"
-              />
-              <label for="in-presenza">In presenza</label>
-            </div>
+
             <div class="textarea">
+              <label for="note">Note</label>
               <textarea
                 name="note"
                 id="note"
                 rows="4"
                 placeholder="Scrivi qui eventuali richieste..."
               ></textarea>
-              <input type="checkbox" name="trattamento" id="trattamento" />
-              <label for="trattamento"
-                >Accetto il trattamento dei dati personali.</label
-              >
+              <!-- <div class="trattamento">
+                <input type="checkbox" name="trattamento" id="trattamento" />
+                <label for="trattamento"
+                  >Accetto il trattamento dei dati personali.</label
+                >
+              </div> -->
             </div>
           </fieldset>
-          <div>
+          <div class="buttons">
             <button type="submit" class="invia">Invi iscrizione</button>
             <button type="reset" class="anulla">Anulla</button>
           </div>
@@ -104,14 +90,16 @@
       <!-- ASIDE -->
       <aside class="aside">
         <h2>Come funziona</h2>
-        <ol class="aside-list">
+        <ol class="aside-list-2">
           <li>Compili il modulo</li>
           <li>Riceviamo la richiesta</li>
           <li>Ti contattiamo per confermare</li>
         </ol>
         <h2>Orari</h2>
-        <p>Lun - Ven: 9:00 - 18:00</p>
-        <p>Sabato: 9:00 - 13:00</p>
+        <div class="aside-orari">
+          <p>Lun - Ven: 9:00 - 18:00</p>
+          <p>Sabato: 9:00 - 13:00</p>
+        </div>
       </aside>
     </section>
     <!-- FOOTER -->

@@ -111,6 +111,14 @@ p {
   padding: 0 200px;
 }
 
+.main-container-2 {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 30px;
+  margin: 30px;
+  padding: 0 200px;
+}
+
 .main-title {
   padding-bottom: 30px;
 }
@@ -150,7 +158,8 @@ blockquote {
   background-color: white;
   border: 1px solid gainsboro;
   border-radius: 4px;
-  padding: 30px;
+  padding: 20px;
+  align-self: start;
 }
 
 .aside-list {
@@ -164,6 +173,13 @@ blockquote {
   font-size: 1.1rem;
 }
 
+.aside-list-2 li {
+  padding: 10px 0;
+  border-bottom: 1px solid gainsboro;
+  font-size: 1.1rem;
+  margin-left: 20px;
+}
+
 .aside-list a {
   color: #396158;
 }
@@ -174,13 +190,22 @@ blockquote {
 
 .aside p {
   margin-left: 15px;
-  padding-bottom: 25px;
 }
 
 .aside h3 {
   padding: 0;
 }
 
+.aside h2 {
+  padding-top: 20px;
+}
+
+.aside-orari p {
+  border-bottom: 1px solid gainsboro;
+  font-size: 1.1rem;
+  margin: 0;
+  padding: 10px 0;
+}
 /* ********************* FOOTER ***************** */
 .footer {
   background-color: #262626;
@@ -193,4 +218,86 @@ blockquote {
 
 .footer a {
   color: white;
+}
+
+form {
+  /* width: 70%;
+  display: flex;
+  flex-direction: column; */
+}
+
+fieldset {
+  background-color: white;
+  border: 1px solid gainsboro;
+  border-radius: 4px;
+  padding: 30px;
+  width: 80%;
+  margin: 15px;
+}
+
+legend {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+label {
+  display: block;
+  margin: 6px 0;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  color: #333333;
+  box-sizing: border-box;
+}
+
+textarea {
+  margin: 0 0 16px 0;
+  width: 100%;
+}
+
+.textarea {
+  padding: 12px 0;
+  border-radius: 4px;
+  font-size: 1rem;
+  resize: vertical;
+  margin-bottom: 16px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  padding-left: 20px;
+}
+
+button {
+  color: white;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+}
+
+.invia {
+  background-color: #589285;
+}
+
+.invia:hover {
+  background-color: #74bfaf;
+}
+
+.anulla {
+  background-color: gray;
+}
+
+.anulla:hover {
+  background-color: rgb(170, 168, 168);
 }
